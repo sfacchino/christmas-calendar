@@ -30,9 +30,9 @@ for (let i = 0; i < $btns.length; i++) {
 	$btn.addEventListener("click", () => {
 		let nbrAleatoire = Math.round(Math.random() * 23);
 		let url = gifs[nbrAleatoire];
-        $btn.style.background = `center / cover url(${url}) no-repeat`
+		$btn.style.background = `center / cover url(${url}) no-repeat`;
 	});
-}/*
+} /*
 const $buttons = document.querySelectorAll("button");
 for (let i = 0; i < $buttons.length; i++) {
     let $selectedButtons = $buttons[i];
