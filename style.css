@@ -5,14 +5,12 @@ body {
 	display: flex;
 	justify-content: center;
 	min-height: 100vh;
-    background-color: #f3f3f3;
-}
-main {
-	
+	background-color: #f3f3f3;
 }
 button {
 	border: none;
-    transition:  1.5s ease-in-out;
+	transition: 1.5s ease-in-out;
+	font-size: 72px;
 }
 button:hover {
 	transform: scale(1.5) rotatey(180deg);
@@ -22,8 +20,8 @@ button:hover {
 	padding: 41px;
 	border-radius: 8px;
 }
-svg{
-    display: none;
+svg {
+	display: none;
 }
 
 .p1 {
@@ -218,9 +216,9 @@ h1 {
 	gap: 8px;
 }
 @media screen and (min-width: 720px) {
-    svg{
-        display: block;
-    }
+	svg {
+		display: block;
+	}
 	.cld {
 		display: grid;
 		grid-template-areas:
